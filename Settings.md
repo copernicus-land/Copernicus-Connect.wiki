@@ -9,7 +9,7 @@ The Settings menu gives access to following settings:
 
 ## User
 
-### 🔑 WEkEO Login
+**🔑 WEkEO Login**
 
 To use the plugin, a **valid WEkEO account** is required.  
 Enter your username and password in the login window and click **Save**.  
@@ -19,13 +19,13 @@ You can create a free account via the [registration page](https://www.wekeo.eu/)
 
 ---
 
-### 🖼 Example Login Window
+**🖼 Example Login Window**
 
 <img width="522" height="292" alt="image" src="https://github.com/user-attachments/assets/925b21cd-e87d-4e4e-8660-c1d4aed45e3f" />
 
 ---
 
-### 🛠 Troubleshooting Login Issues
+**🛠 Troubleshooting Login Issues**
 
 If you experience login problems, you can manually check and update the stored credentials in the hidden **`.hdarc`** file:
 
