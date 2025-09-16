@@ -2,8 +2,8 @@ The Settings menu gives access to following settings:
 
 - [User](#user)
 - [Terms and Condition](#Terms-and-Condition)
-- [Paths](Paths)
-- Set Limit in Search
+- [Paths](#Paths)
+- Set Limit in Search](#Set-Limit-in-Search)
 
 <img width="219" height="169" alt="image" src="https://github.com/user-attachments/assets/d2ccb60d-457a-417b-a98c-581d055a89ff" />
 
@@ -62,5 +62,10 @@ In this dialog you can set the **default download folder** for Copernicus data.
 - Click **Save** to confirm your choice.  
 - The selected folder will be used as the default location for all future downloads.
 
+## Set Limit in Search
+
+<img width="357" height="126" alt="image" src="https://github.com/user-attachments/assets/2611ef9a-a017-443b-8e62-a5a0ed60f084" />
+
+Here you can set the default maximum number of results to return when downloading. Set to 0 to return all results.
 
 
