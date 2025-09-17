@@ -3,7 +3,4 @@ Here you will find installation instructions, usage examples, and troubleshootin
 
 📖 Use the sidebar to navigate:
 
-- [Installation](Installation)
-- [User Guide](User-Guide)
-- [FAQ](FAQ)
-- [Troubleshooting](Troubleshooting)
+
