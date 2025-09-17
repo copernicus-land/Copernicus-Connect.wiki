@@ -1,1 +1,1 @@
-* [Settings](Settings)
+* [Settings Menu](Settings-Menu)
