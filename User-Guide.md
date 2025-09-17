@@ -1,1 +1,1 @@
-* [Settings Menu](Settings-Menu)
+* [Settings Menu](#Settings-Menu)
