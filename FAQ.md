@@ -1,6 +1,7 @@
 
 - [Download does not finish](#Download-does-not-finish)
 - [Login fails](#login-fails)
+-- [User password](#user-password)
 
 
 ### Download does not finish
@@ -41,4 +42,23 @@ X-Gravitee-Transaction-Id: 13d69334-862f-49a7-9693-34862fd9a7b2
 X-Gravitee-Request-Id: 13d69334-862f-49a7-9693-34862fd9a7b2
 
 
+### User password
+
+The WEkEO username and password used by the HDA client are stored locally in a hidden configuration file called **`.hdarc`**.
+
+#### Location
+- **Windows:**  
+  `C:\Users\[your username]\.hdarc`
+
+- **Linux / macOS:**  
+  `/home/[your username]/.hdarc`  
+
+Make sure hidden files are visible in your file explorer.
+
+#### Content
+The file is a simple text file. Example:
+
+
+  user:myusername
+  password:mypassword
 
