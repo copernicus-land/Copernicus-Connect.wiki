@@ -2,7 +2,7 @@
 - [[Installation]]
 - [[Settings Menu]]
 - [[Filter Dataset]]
-- [[Download]]
+- [[Query parameters]]
 - [[FAQ]]
 
 # Other
