@@ -1,4 +1,4 @@
-# User Guide
+# User Manual
 - [[Installation]]
 - [[Settings Menu]]
 - [[Filter Dataset]]
