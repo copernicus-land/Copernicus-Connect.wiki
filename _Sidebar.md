@@ -1,6 +1,6 @@
 # User Guide
 - [[Installation]]
-- [[Settings]]
+- [[Settings Menu]]
 - [[Filter Dataset]]
 - [[Download]]
 - [[FAQ]]
