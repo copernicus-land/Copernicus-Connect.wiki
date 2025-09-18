@@ -1,7 +1,7 @@
 
 - [Download does not finish](#Download-does-not-finish)
 - [Login fails](#login-fails)
--- [User password](#user-password)
+- [User password](#user-password)
 
 
 ### Download does not finish
