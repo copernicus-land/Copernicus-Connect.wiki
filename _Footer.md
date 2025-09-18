@@ -1,1 +1,1 @@
-Copernicu Connect
+Copernicus Connect
